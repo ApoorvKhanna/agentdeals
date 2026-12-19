@@ -42960,6 +42960,26 @@
           "read_on": "2026-12-02"
         }
       ]
+    },
+    {
+      "vendor": "Vaaya",
+      "category": "AI / ML",
+      "description": "Free OpenAI-compatible LLM API: GPT-OSS 120B, DeepSeek V4 Flash (1M context), Gemma 4 26B and GPT-OSS 20B share 200,000 tokens a day and 30 requests a minute per account, no card, reset at midnight IST. The same key gets 5,000 characters of speech (Kokoro 82M), 30 minutes of transcription (Whisper Large v3 Turbo) and 1,000,000 embedding tokens (Qwen3 Embedding 8B) a day. One key per GitHub account at least 90 days old. Base URL https://vaaya.ai/api/llm/v1. Free models are not served in mainland China.",
+      "tier": "Free",
+      "url": "https://vaaya.ai/free-llm-api?utm_source=github&utm_medium=list&utm_campaign=free-llm-api&utm_content=agentdeals",
+      "tags": [
+        "ai",
+        "ml",
+        "llm",
+        "inference",
+        "free tier",
+        "openai-compatible",
+        "deepseek",
+        "speech-to-text",
+        "text-to-speech",
+        "embeddings"
+      ],
+      "verifiedDate": "2026-12-19"
     }
   ],
   "changes": []
